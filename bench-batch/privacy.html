@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Bench Batch Privacy Policy</title>
   <style>
+    html{color-scheme:light dark}
     body { max-width: 46rem; margin: 3rem auto; padding: 0 1.2rem; font: 1.05rem/1.65 system-ui, -apple-system, sans-serif; color: #2a1f1a; background: #faf4ea; }
+    @media (prefers-color-scheme: dark) { body { color: #f5ede2; background: #1a1411; } h1, h2 { color: #f3c98b; } a { color: #f3c98b; } }
     h1, h2 { line-height: 1.2; color: #2a1f1a; }
     a { color: #9e4722; }
   </style>
@@ -13,7 +15,7 @@
 <body>
   <main>
     <h1>Bench Batch Privacy Policy</h1>
-    <p>Effective date: December 17, 2026 · Applies to Bench Batch: Sourdough Planner on Android (<code>com.newidea.sourdough_batch_board</code>) and iOS (<code>com.newidea.benchBatch</code>).</p>
+    <p>Effective date: December 25, 2026 &middot; Applies to Bench Batch: Sourdough Planner on Android (<code>com.newidea.sourdough_batch_board</code>) and iOS (<code>com.newidea.benchBatch</code>).</p>
 
     <section>
       <h2>Your bakery records stay on your device</h2>
@@ -21,19 +23,19 @@
     </section>
 
     <section>
-      <h2>Optional Pro purchase</h2>
-      <p>Google Play (on Android) and Apple App Store (on iPhone) process one-time Pro purchases. RevenueCat handles randomly generated anonymous app user identifiers, purchase history, and entitlement status solely to verify and restore Bench Batch Pro access. Bench Batch never receives your payment card details, and purchase data is not linked to your personal identity or used for advertising.</p>
+      <h2>Optional Bench Batch Pro subscriptions &amp; lifetime unlock</h2>
+      <p>On Android (Google Play), Bench Batch Pro is available as an optional auto-renewing subscription (Annual Pro with a 7-day free trial or Monthly Pro with a 3-day free trial) or a one-time Lifetime Pro purchase; existing Lifetime Pro buyers retain permanent access via Restore purchases. On iOS (Apple App Store), Bench Batch Pro purchases are processed through Apple App Store. RevenueCat handles randomly generated anonymous app user identifiers, purchase history, and entitlement status solely to verify, unlock, and restore Bench Batch Pro access. Bench Batch never receives your name, email address, or payment card details, and purchase data is never linked to your personal identity or used for advertising.</p>
     </section>
 
     <section>
       <h2>Optional anonymous usage insights</h2>
-      <p>Optional anonymous usage insights are turned off by default. On builds configured with optional Google Firebase Analytics, only if you explicitly opt in (during the optional first-run choice or in Settings) does Bench Batch send three parameterless app interaction counts to Google Firebase Analytics: core action completed, Pro screen viewed, and upgrade button tapped, together with Firebase's anonymous app installation identifier and coarse IP-derived approximate region. These counts contain zero recipe names, customer names, weights, files, user IDs, or advertising IDs, and are encrypted in transit and never sold or shared for advertising. Advertising storage, ad personalization, and automatic screen tracking remain permanently disabled. You can turn off Anonymous usage insights anytime in Settings to stop future collection and clear local analytics state; all offline features and Pro access remain fully usable.</p>
+      <p>Optional anonymous usage insights are turned off by default. On builds configured with optional Google Firebase Analytics, only if you explicitly opt in (during the optional first-run choice or in Settings) does Bench Batch send seven parameterless app interaction counts to Google Firebase Analytics: core bakery action completed (<code>core_action_done</code>), Pro screen viewed (<code>paywall_viewed</code>), checkout button tapped (<code>purchase_tapped</code>), and store purchase reliability counts (<code>paywall_offer_load_failed</code>, <code>purchase_failed</code>, <code>trial_started</code>, <code>purchase_completed</code>), together with Firebase's anonymous app installation identifier and coarse IP-derived approximate region. These counts contain zero recipe names, customer names, weights, files, user IDs, or advertising IDs, and are encrypted in transit and never sold or shared for advertising. Advertising storage, ad personalization, and automatic screen tracking remain permanently disabled. You can turn off Anonymous usage insights anytime in Settings to stop future collection and clear local analytics state; all offline features and Pro access remain fully usable.</p>
       <p>On builds without Firebase client configuration linked (including the initial iOS 1.0.0 release), no usage insights or diagnostics are collected and the setting remains hidden while all offline bakery features and Pro access remain available.</p>
     </section>
 
     <section>
       <h2>Keeping or removing records</h2>
-      <p>Uninstalling Bench Batch deletes its local on-device records. Delete any backup files, PDFs, or CSV sheets you exported separately. Uninstalling the app does not delete purchase history retained by Google Play, Apple App Store, or RevenueCat.</p>
+      <p>Uninstalling Bench Batch deletes its local on-device records. Delete any backup files, PDFs, or CSV sheets you exported separately. Uninstalling the app does not delete purchase history retained by Google Play, Apple App Store, or RevenueCat. For privacy questions or RevenueCat deletion requests, email <a href="mailto:support@newideas.cc">support@newideas.cc</a>.</p>
     </section>
 
     <section>
@@ -41,5 +43,8 @@
       <p>If you email <a href="mailto:support@newideas.cc">support@newideas.cc</a>, your email address and message are used only to respond to your request.</p>
     </section>
   </main>
+  <footer>
+    <p><a href="support.html">Support</a> &middot; <a href="https://apps.newideas.cc/bench-batch/">Bench Batch Web Tool</a> &middot; <a href="https://www.revenuecat.com/privacy/">RevenueCat Privacy</a> &middot; <a href="https://policies.google.com/privacy">Google Privacy</a></p>
+  </footer>
 </body>
 </html>
